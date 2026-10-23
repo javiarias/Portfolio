@@ -9,7 +9,7 @@ const workExperience = [
         extra: "",
         videos: [ ],
         images: [ "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3930330/70039ba9c1c4d97e2ad404482eb3cd32f876dee2/capsule_616x353.jpg?t=1787749819" ],
-        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/3930330/Sesame_Street_Friends__Fun/"} ],
+        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/3930330/Sesame_Street_Friends__Fun/"}, {name: "Switch", link: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Sesame-Street-Friends-Fun-3147246.html"}, {name: "PlayStation", link: "https://store.playstation.com/en-us/product/HP3768-PPSA35654_00-0072083337807055"}, {name: "Xbox", link: "https://www.xbox.com/en-gb/games/store/sesame-street-friends-fun/9nhsc624gv7x"} ],
     },
     {
         name: "DreamWorks Gabby’s Dollhouse: Ready to Party",
@@ -21,7 +21,7 @@ const workExperience = [
         extra: "",
         videos: [ ],
         images: [ "images/games/dollhouse.avif", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222830/5866556d58994fd6108c07b31480521a1c26b277/ss_5866556d58994fd6108c07b31480521a1c26b277.1920x1080.jpg" ],
-        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/3222830/DreamWorks_Gabbys_Dollhouse_Ready_to_Party/"} ],
+        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/3222830/DreamWorks_Gabbys_Dollhouse_Ready_to_Party/"}, {name: "Switch", link: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DreamWorks-Gabby-s-Dollhouse-Ready-to-Party-2880966.html"}, {name: "PlayStation", link: "https://store.playstation.com/en-us/product/HP3768-PPSA26016_00-GABBYBASEGAME000"}, {name: "Xbox", link: "https://www.xbox.com/en-gb/games/store/dreamworks-gabbys-dollhouse-ready-to-party/9nfq1xmxdln6"} ],
     },
     {
         name: "Gigantosaurus: Dino Sports",
@@ -33,7 +33,7 @@ const workExperience = [
         extra: "",
         videos: [ ],
         images: [ "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000062573/7a9ccfe45242f41d21a0aa7930ac3b405c6b171d0a9139360fb1f88d94467b39", "images/games/gigantoScreenshot.jpg" ],
-        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/2238260/Gigantosaurus_Dino_Sports/"} ],
+        links: [ {name: "Steam Page", link: "https://store.steampowered.com/app/2238260/Gigantosaurus_Dino_Sports/"}, {name: "Switch", link: "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Gigantosaurus-Dino-Sports-2575318.html"}, {name: "PlayStation", link: "https://store.playstation.com/en-us/concept/10007340"}, {name: "Xbox", link: "https://www.xbox.com/en-gb/games/store/gigantosaurus-dino-sports/9nldwlfwkfzh"} ],
     },
     {
         name: "Star Citizen, Squadron 42",
