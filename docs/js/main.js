@@ -90,9 +90,9 @@ document.getElementById("myHeader").innerHTML = `
 		<ul class="navbar-nav w-100 justify-content-center">
 			<li class="nav-item ${window.location.pathname.includes("index") ? "active" : '' }"><a class="nav-link" style="text-align: center" href="index.html"> <i class="bi bi-briefcase"></i> Work </a></li>
 			<li class="nav-item ${window.location.pathname.includes("personal") ? "active" : '' }" id="aboutBtn"><a class="nav-link" style="text-align: center" href="personal.html"> <i class="bi bi-controller"></i> Personal </a></li>
-			<li class="nav-item ${window.location.pathname.includes("info") ? "active" : '' }" id="aboutBtn"><a class="nav-link" style="text-align: center" href="info.html"> <i class="bi bi-person"></i> About</a></li>
-			<li class="nav-item ${window.location.pathname.includes("resume") ? "active" : '' }" id="aboutBtn"><a class="nav-link" style="text-align: center" href="resume.html"> <i class="bi bi-file-earmark-person"></i> Resume</a></li>
-		</ul>
+			<li class="nav-item ${window.location.pathname.includes("info") ? "active" : '' }" id="aboutBtn"><a class="nav-link" style="text-align: center" href="info.html"> <i class="bi bi-person"></i> About</a></li>`+
+//			<li class="nav-item ${window.location.pathname.includes("resume") ? "active" : '' }" id="aboutBtn"><a class="nav-link" style="text-align: center" href="resume.html"> <i class="bi bi-file-earmark-person"></i> Resume</a></li>
+		`</ul>
 	</div>
 </nav>
 
